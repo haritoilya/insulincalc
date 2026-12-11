@@ -102,45 +102,20 @@ def render(key):
 <script type="application/ld+json">{ld}</script>
 <script src="/assets/js/analytics.js?v={V}" defer></script>
 </head>
-<body>
-<header class="topbar"><div class="topbar-in">
-  <a class="brand" href="{c['home']}"><img src="/assets/img/favicon.svg" alt="InsulinCalc" width="28" height="28"><span>InsulinCalc</span></a>
-  {nav}
-  <div class="right"><a class="lang-btn" href="{c['alt']}" hreflang="{c['altlang']}" style="text-decoration:none">{c['altlang'].upper()}</a></div>
-</div></header>
-
-<article class="article t1d-article">
-  <p class="small muted"><a href="{c['home']}">{'Главная' if key == 'ru' else 'Home'}</a> › {esc(c['crumb'])}</p>
-  <h1>{esc(c['h1'])}</h1>
-  <div class="note warn">{c['warn']}</div>
-  <p>{esc(c['intro'])}</p>
-  <p class="small muted">{esc(c['upd'])}</p>
-</article>
-
-<section class="t1d-wrap" aria-label="{esc(c['maph'])}">
-  <div class="t1d-bar"><span class="t1d-hint">{esc(c['hint'])}</span>
-    <button type="button" id="t1d-minus" aria-label="{esc(c['minus'])}">−</button>
-    <button type="button" id="t1d-plus" aria-label="{esc(c['plus'])}">+</button></div>
-  <div id="t1d-scroll" class="t1d-scroll">
-    <div id="t1d-map" data-geo="/assets/data/t1d-map.json?v={V}" data-text="{c['txt']}?v={V}" data-aria="{esc(c['aria'])}" data-error="{esc(c['err'])}">
-      <p id="t1d-loading" class="t1d-loading">{esc(c['loading'])}</p>
-    </div>
+<body class="t1d-full">
+<div id="t1d-scroll" class="t1d-scroll">
+  <div id="t1d-map" data-geo="/assets/data/t1d-map.json?v={V}" data-text="{c['txt']}?v={V}" data-aria="{esc(c['aria'])}" data-error="{esc(c['err'])}">
+    <p id="t1d-loading" class="t1d-loading">{esc(c['loading'])}</p>
   </div>
-  <noscript><p class="t1d-loading">{esc(c['noscript'])}</p></noscript>
-</section>
+</div>
+<noscript><p class="t1d-loading">{esc(c['noscript'])}</p></noscript>
+<div class="t1d-tools">
+  <a href="{c['home']}" class="t1d-btn" aria-label="InsulinCalc" title="InsulinCalc">⌂</a>
+  <a href="{c['alt']}" hreflang="{c['altlang']}" class="t1d-btn" title="{c['altlang'].upper()}">{c['altlang'].upper()}</a>
+  <button type="button" class="t1d-btn" id="t1d-minus" aria-label="{esc(c['minus'])}">−</button>
+  <button type="button" class="t1d-btn" id="t1d-plus" aria-label="{esc(c['plus'])}">+</button>
+</div>
 <aside id="t1d-popup" hidden role="dialog"><button type="button" id="t1d-close" aria-label="{esc(c['close'])}">×</button><div id="t1d-note"></div></aside>
-
-<article class="article t1d-article">
-  <h2>{esc(c['refh'])}</h2>
-  <p class="muted">{esc(c['refp'])}</p>
-  <div class="note warn">{esc(notice)}</div>
-  {chr(10).join(ref)}
-</article>
-
-<footer class="site"><div class="container foot-grid">
-  <div>© 2026 InsulinCalc</div>
-  <div class="foot-links">{fl}</div>
-</div></footer>
 <script src="/assets/js/t1d-map.js?v={V}" defer></script>
 </body>
 </html>

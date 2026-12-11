@@ -122,7 +122,7 @@
   }
   function setWidth() {
     var avail = wrap.clientWidth;
-    baseW = avail < 700 ? Math.max(avail * 2.6, 900) : avail;
+    baseW = avail < 700 ? Math.max(avail * 2.6, 900) : Math.min(avail, 1600);
     map.style.width = Math.round(baseW * zoom) + 'px';
   }
   function build(geo, txt) {
