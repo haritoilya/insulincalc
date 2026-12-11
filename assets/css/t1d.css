@@ -1,0 +1,19 @@
+/* Страницы «Об СД1» / «About T1D»: тёмная карта внутри светлого сайта */
+.t1d-wrap{max-width:1200px;margin:8px auto 0;padding:0 12px}
+.t1d-bar{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#14243c;border:1px solid #405d81;border-bottom:0;border-radius:12px 12px 0 0;color:#c4d6eb;font-size:13px}
+.t1d-hint{flex:1;line-height:1.35}
+.t1d-bar button{background:#203a59;border:1px solid #6584ab;color:#fff;border-radius:8px;width:38px;height:34px;font-size:18px;cursor:pointer;flex:none}
+.t1d-scroll{background:#081220;border:1px solid #405d81;border-radius:0 0 12px 12px;overflow:auto;height:74vh;min-height:420px;-webkit-overflow-scrolling:touch}
+.t1d-scroll svg{max-width:none}
+.t1d-label{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:5px;line-height:1.13;font-family:Arial,sans-serif}
+[data-note]{cursor:help;outline:none}[data-note]:focus-visible{filter:drop-shadow(0 0 7px #fff)}
+.t1d-loading{color:#c4d6eb;padding:24px;margin:0}
+#t1d-popup{position:fixed;z-index:60;width:min(440px,calc(100vw - 24px));max-height:42vh;overflow:auto;background:#182a44;color:#f3f7ff;border:1px solid #83aee1;border-radius:10px;padding:14px 38px 14px 16px;box-shadow:0 12px 28px #0009;overflow-wrap:anywhere;line-height:1.45;font-size:14px}
+#t1d-popup[hidden]{display:none}
+#t1d-note{white-space:pre-wrap}
+#t1d-close{position:absolute;right:6px;top:6px;background:#203a59;border:1px solid #6584ab;color:#fff;border-radius:6px;width:30px;height:30px;font-size:18px;cursor:pointer}
+@media(max-width:700px){#t1d-popup{left:8px;right:8px;bottom:8px;top:auto;width:auto;max-height:46vh}.t1d-scroll{height:70vh}}
+.t1d-article h3{margin:28px 0 6px;font-size:20px}.t1d-article h4{margin:16px 0 6px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.t1d-card{border:1px solid var(--line);border-radius:10px;background:#fff;margin:6px 0;padding:0}
+.t1d-card summary{cursor:pointer;padding:10px 14px;font-weight:600;list-style-position:inside}
+.t1d-card .t1d-note{padding:0 14px 14px;white-space:pre-wrap;line-height:1.5;font-size:14px;color:#3c4043;overflow-wrap:anywhere}

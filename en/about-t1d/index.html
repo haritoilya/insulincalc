@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About T1D — Interactive Map of Type 1 Diabetes Hypotheses — InsulinCalc</title>
+<meta name="description" content="Interactive “T1D Universe” map: beta, alpha and delta cells, immunity, ER stress, TXNIP, regeneration. Original hypotheses, not medical advice.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://insulincalc.online/en/about-t1d/">
+<link rel="alternate" hreflang="en" href="https://insulincalc.online/en/about-t1d/">
+<link rel="alternate" hreflang="ru" href="https://insulincalc.online/o-sd1/">
+<meta name="theme-color" content="#1a73e8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="About T1D: the interactive “T1D Universe” map">
+<meta property="og:description" content="Interactive “T1D Universe” map: beta, alpha and delta cells, immunity, ER stress, TXNIP, regeneration. Original hypotheses, not medical advice.">
+<meta property="og:url" content="https://insulincalc.online/en/about-t1d/">
+<meta property="og:image" content="https://insulincalc.online/assets/img/og-image-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261124a">
+<link rel="stylesheet" href="/assets/css/t1d.css?v=20261124a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InsulinCalc", "item": "https://insulincalc.online/en/"}, {"@type": "ListItem", "position": 2, "name": "About T1D", "item": "https://insulincalc.online/en/about-t1d/"}]}, {"@type": "WebPage", "name": "About T1D: the interactive “T1D Universe” map", "inLanguage": "en", "url": "https://insulincalc.online/en/about-t1d/", "dateModified": "2026-11-24"}]}</script>
+<script src="/assets/js/analytics.js?v=20261124a" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="/en/"><img src="/assets/img/favicon.svg" alt="InsulinCalc" width="28" height="28"><span>InsulinCalc</span></a>
+  <nav class="nav"><a href="/app/" onclick="try{localStorage.setItem('ic_lang','en')}catch(e){}">Calculator</a><a href="/report/" onclick="try{localStorage.setItem('ic_lang','en')}catch(e){}">Reports</a></nav>
+  <div class="right"><a class="lang-btn" href="/o-sd1/" hreflang="ru" style="text-decoration:none">RU</a></div>
+</div></header>
+
+<article class="article t1d-article">
+  <p class="small muted"><a href="/en/">Home</a> › About T1D</p>
+  <h1>About T1D: the interactive “T1D Universe” map</h1>
+  <div class="note warn">⚠️ <b>The medical statements on this map are unverified.</b> The map contains original hypotheses and claims about treatment (including drugs and supplements, some of which have no evidence base). Do not use it to make medical decisions and do not change your treatment on your own — that is for your diabetes care team. To calculate an insulin dose, use the <a href="/app/" onclick="try{localStorage.setItem('ic_lang','en')}catch(e){}">calculator</a>.</div>
+  <p>This is a reference map of how the islets of Langerhans work in type 1 diabetes and which interventions are discussed in the scientific literature: immunity, endoplasmic reticulum stress, the glucose sensor TXNIP, beta-cell division and regeneration, and the gut–pancreas axis. Hover over or tap any card or arrow to see its description and its incoming and outgoing links.</p>
+  <p class="small muted">Updated: 24 Nov 2026</p>
+</article>
+
+<section class="t1d-wrap" aria-label="Map">
+  <div class="t1d-bar"><span class="t1d-hint">Hover over a card or arrow. Click to pin the description. On a phone, drag the map with your finger.</span>
+    <button type="button" id="t1d-minus" aria-label="Zoom out">−</button>
+    <button type="button" id="t1d-plus" aria-label="Zoom in">+</button></div>
+  <div id="t1d-scroll" class="t1d-scroll">
+    <div id="t1d-map" data-geo="/assets/data/t1d-map.json?v=20261124a" data-text="/assets/data/t1d-en.json?v=20261124a" data-aria="T1D Universe map" data-error="Could not load the map.">
+      <p id="t1d-loading" class="t1d-loading">Loading map…</p>
+    </div>
+  </div>
+  <noscript><p class="t1d-loading">The interactive map needs JavaScript. A text description of every element is given below.</p></noscript>
+</section>
+<aside id="t1d-popup" hidden role="dialog"><button type="button" id="t1d-close" aria-label="Close">×</button><div id="t1d-note"></div></aside>
+
+<article class="article t1d-article">
+  <h2>All map elements as a list</h2>
+  <p class="muted">The same content as text: handy for reading on a phone and for searching the page.</p>
+  <div class="note warn">Medical statements are unverified This map contains original hypotheses and claims about treatment. Do not use it to make medical decisions or to change therapy.</div>
+  <h3>Core: islet cells</h3>
+<details class="t1d-card"><summary>BETA CELL (Insulin, Zn²⁺, GABA, Amylin) Capable of division (self-renewal)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The main endocrine cells of the islets of Langerhans (normally ~60–70% of islet mass). They synthesize and secrete insulin, C-peptide, amylin, GABA and zinc ions (Zn²⁺). When the molecular brake (DYRK1A) is released, they are capable of mitotic division (self-renewal).
+
+⬅️ INCOMING LINKS (WHAT AFFECTS IT):
+• [🔴 Attack] CD8+ killer T cells destroy beta cells during insulitis.
+• [🔴 Death signal] The JAK-STAT pathway and the glucose sensor TXNIP trigger caspase apoptosis.
+• [🟢 Recovery] Return of “dormant” cells from dedifferentiation at high TIR.
+• [🟢 Proliferation] The cell cycle (NFAT / Cyclin D2) triggers division when DYRK1A is blocked.
+
+➡️ OUTGOING LINKS (WHAT IT AFFECTS):
+• [🟢 Secretion] Releases C-peptide (the main marker of how well the pool is preserved).
+• [🟠 Paracrine brake] High local insulin + Zn²⁺ + GABA shut down glucagon release by the alpha cell.</div></details>
+<details class="t1d-card"><summary>“Dormant” beta cells (PDX1 / MAFA)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Dedifferentiated beta cells: a protective transition into a “dormant” state with a temporary shutdown of the insulin-synthesis genes (PDX1, MAFA). The cell stays alive and invisible to killer T cells but does not produce C-peptide.
+
+⬅️ INCOMING LINKS:
+• [🔴 Stress] ER stress and chronic glucotoxicity push working beta cells into dormancy.
+
+➡️ OUTGOING LINKS:
+• [🟢 Redifferentiation] When TIR is kept above 70–80% and ER stress is relieved, they return to work and secrete insulin and C-peptide again.</div></details>
+<details class="t1d-card"><summary>C-peptide (Pool marker)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A protein fragment of the proinsulin molecule, cleaved off in an equimolar (1:1) ratio when the body&#x27;s own insulin is formed. The main laboratory indicator of the number of living, working beta cells.
+
+⬅️ INCOMING LINKS:
+• [🟢 Secretion] Released by the beta cell in proportion to its functional activity.
+
+➡️ OUTGOING LINKS:
+• [📊 Diagnostics] Checked every 3–6 months, strictly against a background of normal/moderately elevated glucose (6–9 mmol/L), to assess how well Nodes 1 and 2 are protecting the pool.</div></details>
+<details class="t1d-card"><summary>DELTA CELL (Somatostatin) Paracrine conductor</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Endocrine cells of the islet of Langerhans (~5–10% of its mass) that secrete the universal inhibitory hormone somatostatin. They act as the intra-islet “conductor” that restrains excessive glucagon secretion.
+
+⬅️ INCOMING LINKS:
+• [🟢 Stimulation] GLP-1 and GIP receptors (cAMP/PKA pathway) trigger the release of somatostatin.
+
+➡️ OUTGOING LINKS:
+• [🟠 Paracrine brake] Through somatostatin (SSTR2 receptors) they suppress glucagon secretion by the alpha cell.</div></details>
+<details class="t1d-card"><summary>ALPHA CELL (Glucagon + ARX/PAX4 reserve) Counter-regulation and reserve</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Endocrine cells of the islet (~20–30% of its mass) that secrete glucagon. In T1D they lose paracrine control from beta cells, causing a glucagon surge right after a meal, yet they are also the main cellular reserve for reprogramming into beta cells (the ARX/PAX4 switch).
+
+⬅️ INCOMING LINKS:
+• [🟠 Brake] Local insulin + Zn²⁺ + GABA from the beta cell and somatostatin from the delta cell.
+• [🔴 Stimulus] The amino acid sensor (mTOR) triggers glucagon release in response to protein.
+• [🟢 Reserve] The Ngn3 gene and the PAX4 switch reprogram alpha cells into beta cells.
+
+➡️ OUTGOING LINKS:
+• [🔴 Pathology] A postprandial glucagon surge to the liver (GCGR) that raises blood sugar.</div></details>
+<h3>Lobe 1 — beta cell</h3>
+<h4>Orbit 1 · intracellular pathways</h4>
+<details class="t1d-card"><summary>HLA Class I molecules (The antigen “display window”) Show the target to killer T cells</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Major histocompatibility complex class I proteins on the beta-cell surface (a “display window” for intracellular peptides). In inflammation their density rises sharply, making the beta cell a visible target for cytotoxic T lymphocytes.
+
+⬅️ INCOMING LINKS:
+• [🔴 Antigen supply] ER stress supplies defective hybrid peptides (HIPs), and the JAK-STAT pathway boosts HLA-I assembly.
+
+➡️ OUTGOING LINKS:
+• [🔴 Targeting the attack] Present antigens to CD8+ killer T cells.</div></details>
+<details class="t1d-card"><summary>JAK-STAT signaling pathway (Intracellular wiring) From IFN-γ to HLA-I and caspases</summary><div class="t1d-note">【DEFINITION AND ROLE】
+An intracellular signaling cascade of Janus kinases (JAK1/JAK2) that carries the signal from pro-inflammatory cytokines (above all interferon-gamma) to the nucleus of the beta cell.
+
+⬅️ INCOMING LINKS:
+• [🔴 Activation] Pro-inflammatory cytokines (IFN-γ, IL-1β, TNF-α).
+• [🟠 Blockade] Baricitinib (a JAK inhibitor) and Omega-3 resolvins.
+
+➡️ OUTGOING LINKS:
+• [🔴 Destruction] Switches on overexpression of HLA Class I and triggers caspase apoptosis of the beta cell.</div></details>
+<details class="t1d-card"><summary>ER stress and HIPs (Failed proinsulin assembly) Defective hybrid peptides</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Endoplasmic reticulum stress — an overload of the “protein assembly factory” inside the beta cell. It leads to misfolding of proinsulin and the formation of hybrid insulin peptides (HIPs), which the immune system takes for foreign antigens.
+
+⬅️ INCOMING LINKS:
+• [🟠 Protection] The chemical chaperones TUDCA and UDCA, and Imatinib, restore protein assembly.
+• [🔴 Risk] Pancramin (non-specific stimulation of the pancreas during active insulitis).
+
+➡️ OUTGOING LINKS:
+• [🔴 Dormancy and attack] Pushes beta cells into “dormancy” (dedifferentiation) and delivers HIPs to the HLA Class I display.</div></details>
+<details class="t1d-card"><summary>TXNIP / Thioredoxin / Caspases (Glucose sensor ──► Apoptosis) Antioxidant block ──► Death</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The main intracellular glucose sensor: with sugar spikes, expression of the TXNIP protein rises sharply, and it binds and blocks the mitochondrial antioxidant thioredoxin, causing an oxidative burst and the start of caspases (programmed death of the beta cell).
+
+⬅️ INCOMING LINKS:
+• [🔴 Activation] Hyperglycemia, glucagon release from the liver, Vasopressin/Cortisol.
+• [🟠 Blockade] Verapamil, the Mitochondrial Shield (Taurine, NAC, Glutathione, ALA, CoQ10, PQQ, Hypoxen) and high TIR.
+
+➡️ OUTGOING LINKS:
+• [🔴 Death] Triggers caspase apoptosis of the beta cell.</div></details>
+<details class="t1d-card"><summary>Cell cycle (DYRK1A ⊣ NFAT / Cyclin D2) (Mechanism of beta-cell mitotic division) Release of the DYRK1A brake + cAMP/PKA switch on replication</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The intranuclear mechanism of division (proliferation) of a mature beta cell. Normally the DYRK1A enzyme keeps NFAT transcription factors out of the nucleus, blocking replication. When the DYRK1A brake is released, NFAT factors enter the nucleus and switch on Cyclin D2 and CDK4, moving the beta cell from rest (G0) into mitosis (S/M).
+
+⬅️ INCOMING LINKS:
+• [🟢 Conditions and stimuli] Endogenous growth factors (IGF-1, prolactin, serotonin, insulin), high TIR &gt; 70–80%, and synergy of DYRK1A inhibitors (Harmine) + GLP-1.
+
+➡️ OUTGOING LINKS:
+• [🟢 Self-renewal] Triggers direct mitotic division of the beta cell (+500–700% in synergy).</div></details>
+<h4>Orbit 2 · systemic cells and hormones</h4>
+<details class="t1d-card"><summary>CD8+ killer T cells (Insulitis) (Cytotoxic T cells) The main executors of the attack</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Autoreactive cytotoxic T lymphocytes — the main effector cells in T1D. They recognize antigens on the HLA Class I display, enter the islet of Langerhans (insulitis) and destroy beta cells using perforin and granzymes.
+
+⬅️ INCOMING LINKS:
+• [🔴 Amplification] HLA Class I molecules, B-cell autoantibodies, bacterial LPS from the gut and ⚠️ Thymusamin.
+• [🟠 Brake] Regulatory Treg cells and Teplizumab (anti-CD3).
+
+➡️ OUTGOING LINKS:
+• [🔴 Direct attack] Destroy beta cells.</div></details>
+<details class="t1d-card"><summary>Treg cells (and IL-10) (Regulatory T lymphocytes) The brake on autoaggression</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Regulatory T lymphocytes (FOXP3+) and their main anti-inflammatory cytokine IL-10. They act as the natural “brake” of the immune system, suppressing autoaggression and maintaining tolerance to beta cells.
+
+⬅️ INCOMING LINKS:
+• [🟢 Stimulation] Butyrate (SCFAs), Vitamin D3 (40–60 ng/mL), myokines (sport), GAD-alum, Abatacept and low-dose ATG.
+
+➡️ OUTGOING LINKS:
+• [🟠 Restraint] Suppress the activity and proliferation of CD8+ killer T cells.</div></details>
+<details class="t1d-card"><summary>Autoantibodies (B-cell arm) (IA-2A 257.6, ICA 64, GADA, ZnT8A) Markers and target pointers</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Specific immunoglobulins of B lymphocytes against beta-cell proteins (the tyrosine phosphatase IA-2A, islet cell antibodies ICA, glutamic acid decarboxylase GADA and the zinc transporter ZnT8A). They do not destroy cells themselves but serve as “spotters” for T cells and as markers of autoimmune activity.
+
+⬅️ INCOMING LINKS:
+• [🟠 Suppression] Rituximab (anti-CD20) temporarily depletes B lymphocytes.
+
+➡️ OUTGOING LINKS:
+• [🔴 Targeting] Increase antigen presentation and point CD8+ killer T cells at the islet.</div></details>
+<details class="t1d-card"><summary>Cytokines (IFN-γ, IL-1β, TNF-α) (Inflammatory storm / viral infection) Activate JAK-STAT and HLA-I</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Pro-inflammatory signaling proteins of immunity (interferon-gamma, interleukin-1 beta, tumor necrosis factor alpha). Their level spikes in acute viral infections and systemic inflammation.
+
+⬅️ INCOMING LINKS:
+• [🟠 Brake] The vagus nerve (N. vagus) suppresses TNF-α, and Omega-3 resolvins resolve inflammation.
+
+➡️ OUTGOING LINKS:
+• [🔴 Activation] Switch on the intracellular JAK-STAT pathway in the beta cell.</div></details>
+<details class="t1d-card"><summary>SCFAs: Butyrate and C2–C4 acids (Colonocyte energy and Treg stimulus) Seals the tight junctions</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Short-chain fatty acids (acetate C2, propionate C3, butyrate C4) synthesized by beneficial microbiota from dietary fiber. The main fuel for intestinal cells (colonocytes) and an epigenetic stimulator of the maturation of regulatory Treg cells.
+
+⬅️ INCOMING LINKS:
+• [🟢 Substrate supply] Digestive enzymes (Creon), probiotics (Trilact) and Zakofalk.
+
+➡️ OUTGOING LINKS:
+• [🟢 Protection] Reduce intestinal permeability (zonulin) and stimulate the growth of Treg cells.</div></details>
+<details class="t1d-card"><summary>Zonulin, SIBO and LPS (GGT) (“Gut — Pancreas” axis) Endotoxins activate immunity</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The pathological cascade of the “Gut — Pancreas” axis: bile stasis (a GGT marker) and small intestinal bacterial overgrowth (SIBO) raise the protein zonulin, which opens the tight junctions of the mucosa. Bacterial lipopolysaccharides (LPS) enter the bloodstream and the pancreatic lymph nodes.
+
+⬅️ INCOMING LINKS:
+• [🟠 Blockade] Choleretics (Hofitol, UDCA, Choline), LPS sorbents (Zosterin 60%, Enterosan, Bactistatin, Humic acids) and butyrate.
+
+➡️ OUTGOING LINKS:
+• [🔴 Provocation] The LPS flow activates dendritic cells and CD8+ killer T cells.</div></details>
+<details class="t1d-card"><summary>Vagus nerve (N. vagus) (Cholinergic pathway) Suppresses TNF-α and cortisol</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The main parasympathetic nerve of the body, implementing the cholinergic anti-inflammatory reflex: by releasing acetylcholine it suppresses the release of pro-inflammatory TNF-α by macrophages and relaxes the sphincter of Oddi.
+
+⬅️ INCOMING LINKS:
+• [🟢 Activation] Warm water in the morning (40–50 °C) and Choline (a precursor of acetylcholine).
+
+➡️ OUTGOING LINKS:
+• [🟠 Brake] Suppresses systemic pro-inflammatory cytokines (TNF-α).</div></details>
+<details class="t1d-card"><summary>Myokines, hs-CRP and Ferritin (O₂) (Muscle IL-6, irisin, Homocysteine) Sensitivity, IL-10 and oxygen</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The systemic metabolic and oxygen background: myokines (muscle IL-6 and irisin, released during aerobic sport) raise insulin sensitivity and stimulate anti-inflammatory IL-10; Ferritin ensures O₂ transport to mitochondria, while hs-CRP (&lt; 1.0 mg/L) and Homocysteine (&lt; 6–7 µmol/L) control background inflammation.
+
+⬅️ INCOMING LINKS:
+• [🟢 Support] Regular football, Hema-Plex (chelated iron), Magnesium and Panangin.
+
+➡️ OUTGOING LINKS:
+• [🟢 Modulation] Stimulate IL-10 and the work of Treg cells.</div></details>
+<details class="t1d-card"><summary>TIR &gt; 70–80% / HbA1c (Relief of glucotoxicity) A condition for survival and division</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Time in Range — the percentage of the day when blood glucose is within the target corridor of 3.9–10.0 mmol/L (and glycated hemoglobin HbA1c &lt; 6.5–7.0%). The main metabolic criterion for relieving glucotoxicity from the surviving beta cells.
+
+⬅️ INCOMING LINKS:
+• [🟢 Achievement] Precise insulin therapy, a diet with glycemic-index control, Inositol and Chromium.
+
+➡️ OUTGOING LINKS:
+• [🟠 Protection] Blocks the switching on of the apoptosis sensor TXNIP.
+• [🟢 Condition for division] Releases the cell-cycle block, allowing the beta cell to divide.</div></details>
+<details class="t1d-card"><summary>Growth and replication factors (IGF-1, Prolactin, Serotonin, Insulin) Endogenous division stimuli under low inflammation</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The body&#x27;s own hormonal and paracrine factors that stimulate beta-cell proliferation: autocrine insulin (via the IRS2 / PI3K / Akt pathway), insulin-like growth factor-1 (IGF-1), growth hormone (especially active in adolescence), prolactin/lactogens and local serotonin.
+
+⬅️ INCOMING LINKS:
+• [🧬 Physiology] The natural hormonal growth background of a child with good sleep and nutrition.
+
+➡️ OUTGOING LINKS:
+• [🟢 Stimulation] Activate NFAT factors and Cyclin D2 in the cell cycle of the beta cell.</div></details>
+<h4>Orbit 3 · drugs, biotech, supplements</h4>
+<details class="t1d-card"><summary>Teplizumab (Anti-CD3) (Monoclonal antibody) Depletion of killer T cells (PROTECT)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A humanized monoclonal antibody against the CD3 receptor on T lymphocytes (FDA-approved to delay the onset of T1D, and shown to preserve C-peptide in the PROTECT trial). It causes partial depletion of aggressive CD8+ killer T cells while sparing protective Treg cells.
+
+⬅️ INCOMING LINKS:
+• [💊 Targeted immunotherapy] Node 1.
+
+➡️ OUTGOING LINKS:
+• [🟠 Suppression] Depletes the pool of autoreactive CD8+ killer T cells.</div></details>
+<details class="t1d-card"><summary>Thymusamin (bovine thymus cytamine) (⚠️ Non-specific stimulation) Activates both Treg and aggressive CD8+</summary><div class="t1d-note">【DEFINITION AND ROLE — RISK ZONE】
+A complex of regulatory polypeptides from bovine thymus (a supplement with no evidence base in pediatric T1D). It non-specifically stimulates the entire T-cell arm without selecting a subpopulation.
+
+⬅️ INCOMING LINKS:
+• [⚠️ External supplement] Requires great caution during an active autoimmune process.
+
+➡️ OUTGOING LINKS:
+• [🟢 Vector 1] Stimulates protective Treg cells.
+• [🔴 Vector 2 — RISK] Simultaneously stimulates autoreactive CD8+ killer T cells, which may intensify insulitis.</div></details>
+<details class="t1d-card"><summary>GAD-alum (Diamyd), Abatacept and ATG (Antigen therapy and co-stimulation) Re-educating immunity toward Treg</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Modern methods of immune correction in T1D: GAD-alum (injecting the GAD65 antigen into a lymph node to re-educate immunity in the HLA DR3-DQ2 genotype), Abatacept (blocking CD80/86 co-stimulation) and low-dose ATG (low-dose antithymocyte globulin to reset the T-cell arm).
+
+⬅️ INCOMING LINKS:
+• [💊 Clinical immunotherapy] Node 1.
+
+➡️ OUTGOING LINKS:
+• [🟢 Immune tolerance] Shift the balance of the immune system toward Treg cells.</div></details>
+<details class="t1d-card"><summary>Vitamin D3 + K2 (target 40–60 ng/mL) (VDR receptor — avoid toxic doses) Treg immunomodulation</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Cholecalciferol (D3) combined with menaquinone-7 (K2). Through nuclear VDR receptors on lymphocytes it suppresses pro-inflammatory Th1/Th17 cells and stimulates the maturation of protective Treg cells. Target blood 25(OH)D level is 40–60 ng/mL (avoid overdose above 80–100 ng/mL).
+
+⬅️ INCOMING LINKS:
+• [🌿 Basic nutraceutics] Check 25(OH)D every 3–6 months.
+
+➡️ OUTGOING LINKS:
+• [🟢 Stimulation] Increases the pool and suppressive activity of Treg cells.</div></details>
+<details class="t1d-card"><summary>Rituximab (Anti-CD20) (B-lymphocyte depletion) Reduces autoantibody production</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A monoclonal antibody against the surface marker CD20 of mature B lymphocytes. It temporarily removes B cells, reducing autoantibody production and the presentation of islet antigens to T lymphocytes.
+
+⬅️ INCOMING LINKS:
+• [💊 Targeted therapy] TrialNet studies at T1D onset.
+
+➡️ OUTGOING LINKS:
+• [🟠 Block] Depletes B lymphocytes and lowers the autoantibody pool.</div></details>
+<details class="t1d-card"><summary>Baricitinib and Omega-3 / Polyphenols (JAK inhibitor BANDIT + Resolvins) Blocks JAK-STAT cytokine signaling</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A combination of targeted and nutritional anti-inflammatory protection: Baricitinib (an oral JAK1/JAK2 inhibitor that preserved C-peptide in the BANDIT trial) and Omega-3 (EPA/DHA, substrate for resolvins and protectins) + Polyphenols (NF-κB block).
+
+⬅️ INCOMING LINKS:
+• [💊🌿 Combined protection] Node 1 and Node 2.
+
+➡️ OUTGOING LINKS:
+• [🟠 Blockade] Cut off the cytokine signal and the intracellular JAK-STAT pathway.</div></details>
+<details class="t1d-card"><summary>Enzymes and GI motility (Pancreatin/Creon 10,000, Trimedat) Breakdown of nutrients, relief of sphincter of Oddi spasm</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Pancreatin / Creon 10,000 U (minimicrospheres of lipase, amylase and protease to compensate for exocrine pancreatic insufficiency) and Trimedat (trimebutine — a GI motility regulator and antispasmodic of the sphincter of Oddi).
+
+⬅️ INCOMING LINKS:
+• [💊 Digestive support] The basic GI circuit.
+
+➡️ OUTGOING LINKS:
+• [🟢 Effect] Eliminate fermentation/putrefaction and supply full-value substrate for SCFA (butyrate) synthesis.</div></details>
+<details class="t1d-card"><summary>Bile flow, Probiotics and LPS sorbents (Hofitol, Choline, Trilact, Zakofalk, Bactistatin, Enterosan, Zosterin 60%, Humic acids)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A comprehensive clean-up of the “Gut — Gallbladder — Pancreas” axis: Hofitol and Choline (bile fluidity and lecithin synthesis), Trilact (live lactobacilli — a source of acetic acid C2), Zakofalk (direct delivery of butyrate and inulin), and sorbents for LPS endotoxins (Zosterin Ultra 60%, Enterosan, Bactistatin, humic and fulvic acids).
+
+⬅️ INCOMING LINKS:
+• [🌿 Gastro protocol] Protection of the intestinal barrier.
+
+➡️ OUTGOING LINKS:
+• [🟠 Block] Suppress SIBO, lower zonulin levels and cut off the flow of LPS to the pancreas.</div></details>
+<details class="t1d-card"><summary>TUDCA, UDCA and Imatinib (Chemical chaperones + c-Abl block) Relief of beta-cell ER stress</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Protectors of the endoplasmic reticulum: TUDCA (tauroursodeoxycholic acid) and UDCA (ursodeoxycholic acid) work as chemical chaperones, helping the beta cell fold proinsulin correctly and lowering bile viscosity (GGT); Imatinib (a c-Abl inhibitor) slows ER stress and dedifferentiation.
+
+⬅️ INCOMING LINKS:
+• [💊 Node 2 protection] Protection of the intracellular insulin factory.
+
+➡️ OUTGOING LINKS:
+• [🟠 Stress relief] Suppress ER stress and the formation of defective hybrid peptides (HIPs).</div></details>
+<details class="t1d-card"><summary>Pancramin (bovine pancreas cytamine) (⚠️ Non-specific stimulation of the pancreas) Risk of ER overload and antigenic noise</summary><div class="t1d-note">【DEFINITION AND ROLE — RISK ZONE】
+A complex of regulatory polypeptides from bovine pancreatic tissue (a supplement with no evidence base in pediatric T1D). Unlike replacement enzymes (Creon), it tries to stimulate the cells of the pancreas itself non-specifically and carries protein fragments of an animal gland.
+
+⬅️ INCOMING LINKS:
+• [⚠️ External supplement] Requires caution during active insulitis.
+
+➡️ OUTGOING LINKS:
+• [🔴 RISK] May increase the metabolic load, the ER stress of beta cells and cross-antigenic noise.</div></details>
+<details class="t1d-card"><summary>Water regimen (40–50 °C / 20–25 °C / avoid (Vagus, bile flow, osmolarity) Lowers cortisol and LPS and keeps TXNIP from switching on</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A fundamental physiological protocol:
+1) In the morning on an empty stomach, 250–350 mL of warm water (40–50 °C) — activates the N. vagus, relaxes the sphincter of Oddi and starts bile outflow.
+2) During the day and when blood glucose &gt; 10 mmol/L — room-temperature water (20–25 °C, 30–35 mL/kg) — lowers osmolarity, restrains vasopressin and keeps TXNIP from switching on.
+3) Avoiding cold water (&lt; 15 °C) — prevents pyloric spasm and a cortisol release.
+
+➡️ OUTGOING LINKS:
+• [🟢 Activation] Switches on the anti-inflammatory N. vagus and lowers osmotic stress.</div></details>
+<details class="t1d-card"><summary>Sport (Football), Hema-Plex, Magnesium and Panangin (Myokines + Ferritin O₂ + K⁺ / Mg²⁺ + Sleep) Relieves exercise hypoxia, grows IL-10</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A synergy of physical activity and electrolyte-oxygen support: regular football (release of the muscle myokines IL-6 and irisin), Hema-Plex (chelated iron with cofactors to replenish ferritin and remove tissue hypoxia during sport), Magnesium (citrate/glycinate — sleep and lower cortisol) and Panangin (intracellular K⁺ and Mg²⁺).
+
+➡️ OUTGOING LINKS:
+• [🟢 Systemic background] Stimulate myokines, IL-10 and the oxygen supply of mitochondria.</div></details>
+<details class="t1d-card"><summary>Diet (GI control), Inositol and Chromium (Boosting the insulin signal) Relief of glucotoxicity and rising TIR</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Metabolic unloading of beta cells: a low-glycemic-index (GI) diet, Myo-inositol (a second messenger of the insulin receptor) and Chromium (a cofactor of chromodulin). They raise tissue sensitivity to insulin and smooth out glucose peaks.
+
+➡️ OUTGOING LINKS:
+• [🟢 Result] Ensure a high TIR &gt; 70–80% and relieve glucotoxicity.</div></details>
+<details class="t1d-card"><summary>Mitochondrial shield: Taurine, NAC, Glutathione, Octolipen (ALA), CoQ10, PQQ, Hypoxen (Glutathione and antioxidant reserve, respiratory chain and thioredoxin protection) Quenching free radicals (ROS) and blocking the TXNIP → Apoptosis cascade</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Comprehensive antioxidant and bioenergetic protection of the beta-cell mitochondria:
+• Taurine, NAC (N-acetylcysteine), Glutathione and Octolipen (alpha-lipoic acid) — replenish the glutathione reserve and protect the thioredoxin protein.
+• Coenzyme Q10, PQQ (pyrroloquinoline quinone) and Hypoxen — support the respiratory chain of ATP synthesis and mitochondrial biogenesis, and protect against hypoxia during sport.
+
+➡️ OUTGOING LINKS:
+• [🟠 Death blockade] Quench free radicals (ROS) and interrupt the TXNIP → Apoptosis cascade.</div></details>
+<details class="t1d-card"><summary>Verapamil (CLVer trial) (L-type Ca²⁺ channel blocker) Suppresses the TXNIP gene by 50–80%</summary><div class="t1d-note">【DEFINITION AND ROLE】
+A slow L-type calcium channel blocker. In the randomized pediatric CLVer trial (JAMA) it was shown to preserve C-peptide secretion in children with newly diagnosed T1D by reducing intracellular calcium overload and suppressing expression of the TXNIP gene by 50–80%.
+
+➡️ OUTGOING LINKS:
+• [🟠 Direct block] Suppresses the glucose sensor TXNIP and protects the beta cell from apoptosis.</div></details>
+<details class="t1d-card"><summary>Beta-cell division stimulators: DYRK1A inhibitors (Harmine) + GLP-1 (synergy) and iPSC (CRISPR/CD47) (Release of the DYRK1A brake + cAMP/PKA pathway → 7-fold faster division + cell replacement) Restoring the beta-cell pool provided autoimmunity is controlled (Node 1)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Technologies for restoring beta-cell mass (Node 3):
+1) DYRK1A inhibitors (Harmine and analogues) in combination with GLP-1 receptor agonists — release the intranuclear ban on division and, in synergy, speed up the replication of human beta cells 5–7 times (+700%).
+2) Hypoimmune iPSC stem cells (CRISPR / CD47, VX-264 / Sana projects) — replacing the lost pool without lifelong immunosuppression.
+
+➡️ OUTGOING LINKS:
+• [🟢 Replication] Activate the cell cycle (NFAT / Cyclin D2) and replenish the beta-cell pool.</div></details>
+<h3>Lobe 2 — delta cell</h3>
+<h4>Orbit 1 · intracellular pathways</h4>
+<details class="t1d-card"><summary>GLP-1 and GIP receptors (cAMP/PKA) (Membrane sensor of the delta cell) Trigger somatostatin secretion</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Membrane incretin receptors on delta cells. When bound by GLP-1 or GIP they activate the intracellular cAMP/PKA cascade, which stimulates the release of somatostatin.
+
+⬅️ INCOMING LINKS:
+• [🟢 Endogenous signal] The gut&#x27;s own GLP-1.
+• [🟢 Pharmacology] GLP-1 receptor agonists and Tirzepatide.
+
+➡️ OUTGOING LINKS:
+• [🟢 Activation] Trigger somatostatin secretion by the delta cell.</div></details>
+<h4>Orbit 2 · systemic cells and hormones</h4>
+<details class="t1d-card"><summary>Endogenous gut GLP-1 (L and K cells of the gut mucosa) Natural incretin response</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Glucagon-like peptide-1, produced by L cells of the distal small intestine and colon in response to nutrient intake and fiber fermentation.
+
+⬅️ INCOMING LINKS:
+• [🟢 Nutrition] Fermentable fiber, resistant starch and food sequencing.
+
+➡️ OUTGOING LINKS:
+• [🟢 Signal] Binds GLP-1/GIP receptors on delta and beta cells.</div></details>
+<h4>Orbit 3 · drugs, biotech, supplements</h4>
+<details class="t1d-card"><summary>Incretins: GLP-1 / Tirzepatide (Liraglutide, Semaglutide, GIP/GLP-1) Stimulate delta cells + protect beta cells</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Synthetic GLP-1 receptor agonists (Liraglutide, Semaglutide) and dual GIP/GLP-1 agonists (Tirzepatide). Used in T1D research to suppress postprandial glucagon via delta cells, reduce ER stress and synergize with DYRK1A inhibitors for beta-cell division.
+
+⬅️ INCOMING LINKS:
+• [💊 External prescription] Therapy of Nodes 3 and 4.
+
+➡️ OUTGOING LINKS:
+• [🟢 Stimulation] Activate GLP-1/GIP receptors on delta and beta cells.</div></details>
+<details class="t1d-card"><summary>Fermentable fiber and Resistant starch (Stimulation of gut L cells) Boosts release of your own GLP-1</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Dietary fiber (vegetables, greens, cooled potatoes/grains, inulin, flax/chia seeds) that is not digested in the upper GI tract but is fermented by the microbiota into short-chain fatty acids.
+
+⬅️ INCOMING LINKS:
+• [🥗 Basic diet] The first stage of a meal (fiber before protein and carbohydrates).
+
+➡️ OUTGOING LINKS:
+• [🟢 Stimulation] Activates gut L cells to release endogenous GLP-1 and to synthesize butyrate.</div></details>
+<h3>Lobe 3 — alpha cell</h3>
+<h4>Orbit 1 · intracellular pathways</h4>
+<details class="t1d-card"><summary>SSTR2 and Insulin/Zn²⁺ receptors (Paracrine locks of the alpha cell) Receive the “Stop” signal</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Somatostatin receptor type 2 (SSTR2) and insulin/zinc receptors on the alpha-cell membrane. Normally they close ion channels and block glucagon release in response to signals from beta and delta cells.
+
+⬅️ INCOMING LINKS:
+• [🟠 Modulation] Pramlintide (mimics the amylin brake) and SSTR2 antagonists (ZT-01 — temporarily release the excess block during hypoglycemia).
+
+➡️ OUTGOING LINKS:
+• [🟠 Block] Shut down glucagon secretion by the alpha cell.</div></details>
+<details class="t1d-card"><summary>Amino acid sensor (mTOR) (“Liver — Alpha cell” axis) Response to protein (Arginine/Alanine)</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The intracellular sensor complex of the alpha cell (mTORC1 pathway) that responds to a rise in blood amino acids (arginine, alanine, glutamine) after a protein meal.
+
+⬅️ INCOMING LINKS:
+• [🟠 Control] Meal order (Food Sequencing), fractional FPU counting and Zinc smooth out the sharp amino acid peak.
+
+➡️ OUTGOING LINKS:
+• [🔴 Stimulus] When local insulin is deficient, triggers a delayed glucagon release by the alpha cell.</div></details>
+<h4>Orbit 2 · systemic cells and hormones</h4>
+<details class="t1d-card"><summary>Ngn3 gene and PAX4 switch (Neogenesis and transdifferentiation) Reprogramming alpha into beta</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Key transcription factors: Ngn3 (Neurogenin-3) starts the formation of new endocrine cells from ductal progenitors, while PAX4 suppresses the ARX gene and switches the alpha-cell profile into an insulin-producing, beta-like cell.
+
+⬅️ INCOMING LINKS:
+• [🟢 Stimulation] GABA and the FMD metabolic protocol (in preclinical models).
+
+➡️ OUTGOING LINKS:
+• [🟢 Transdifferentiation] Turn alpha cells into new insulin-producing cells.</div></details>
+<details class="t1d-card"><summary>Glucagon ──► Liver (GCGR) (Postprandial hyperglucagonemia) Glucose boost from the liver after meals</summary><div class="t1d-note">【DEFINITION AND ROLE】
+An alpha-cell hormone that binds GCGR receptors in the liver and triggers glycogen breakdown and the synthesis of new glucose (gluconeogenesis). In T1D it is released inappropriately right after a meal, worsening hyperglycemia.
+
+⬅️ INCOMING LINKS:
+• [🔴 Secretion] Excess release by the alpha cell.
+• [🟠 Block] Volagidemab (a GCGR blocker) and Berberine (an AMPK activator).
+
+➡️ OUTGOING LINKS:
+• [🔴 Glucotoxicity] Pushes sugar into the blood and activates the TXNIP protein in the beta cell.</div></details>
+<details class="t1d-card"><summary>Vasopressin and Cortisol (“Dawn phenomenon”) (Osmolarity / Counter-insulin background) Increase hepatic gluconeogenesis</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Counter-insulin stress and water-balance hormones: vasopressin is released with dehydration and rising plasma osmolarity, while cortisol gives a circadian morning peak (the “dawn phenomenon”), boosting liver glucose output.
+
+⬅️ INCOMING LINKS:
+• [🔴 Provocation] Cold water (&lt;15 °C), dehydration and lack of sleep.
+• [🟠 Suppression] Room-temperature water (20–25 °C) and Magnesium.
+
+➡️ OUTGOING LINKS:
+• [🔴 Load] Raise blood glucose and switch on the TXNIP cascade in the beta cell.</div></details>
+<h4>Orbit 3 · drugs, biotech, supplements</h4>
+<details class="t1d-card"><summary>GABA and the FMD protocol (Stimulus for PAX4 and the Ngn3 gene) Conversion of alpha into beta cells</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Gamma-aminobutyric acid (a paracrine neurotransmitter of the islet) and the fasting-mimicking diet (FMD). In preclinical models they trigger expression of the Ngn3 gene and the PAX4 switch (FMD is not used in children with T1D because of the risk of ketoacidosis).
+
+⬅️ INCOMING LINKS:
+• [🧪 Experimental node] Regeneration studies of Node 3.
+
+➡️ OUTGOING LINKS:
+• [🟢 Activation] Stimulate the Ngn3 gene and the PAX4 switch in the alpha cell.</div></details>
+<details class="t1d-card"><summary>Pramlintide and SSTR2 antagonists (ZT-01) (Amylin analogue + release of the brake during hypo) Flattens post-meal peaks + rescues at &lt;3.9</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Two targeted regulators of alpha cells: Pramlintide (a synthetic amylin analogue that slows the GI tract and suppresses glucagon after meals) and selective SSTR2 antagonists (ZT-01, which release the excess somatostatin brake when glucose falls below 3.9 mmol/L).
+
+⬅️ INCOMING LINKS:
+• [💊 Node 4 pharmacology] Bihormonal correction of T1D.
+
+➡️ OUTGOING LINKS:
+• [🟠 Modulation] Control SSTR2 receptors and alpha-cell secretion.</div></details>
+<details class="t1d-card"><summary>Volagidemab and Berberine (AMPK) (GCGR block / suppression of gluconeogenesis) Block glucose output from the liver</summary><div class="t1d-note">【DEFINITION AND ROLE】
+Volagidemab is a monoclonal antibody that blocks glucagon receptors (GCGR) in the liver; Berberine is a plant alkaloid that activates the AMPK enzyme and slows hepatic gluconeogenesis (in children on insulin it requires caution because of the risk of delayed hypoglycemia).
+
+⬅️ INCOMING LINKS:
+• [💊 Node 4 levers] Control of the hepatic glucagon link.
+
+➡️ OUTGOING LINKS:
+• [🟠 Block] Block the action of glucagon on the liver (GCGR).</div></details>
+<details class="t1d-card"><summary>Food sequencing, FPU, Zinc (glycinate / L-carnosine) and Selenium (Fiber → Protein → Carbohydrates + insulin cofactors) Smooths the amino-acid glucagon peak and restores the Zn²⁺ brake</summary><div class="t1d-note">【DEFINITION AND ROLE】
+The nutrition protocol of Node 4: eating in a strict sequence “Fiber → Protein/Fat → Carbohydrates”, fractional counting of fat-protein units (FPU, &lt; 25–30 g protein at a time), plus Zinc (insulin crystallization and the paracrine brake on alpha cells + GI mucosal protection in the form of L-carnosine) and Selenium (a cofactor of glutathione peroxidase).
+
+⬅️ INCOMING LINKS:
+• [🥗 Daily protocol] Nutritional support.
+
+➡️ OUTGOING LINKS:
+• [🟠 Smoothing] Reduce peak stimulation of the amino acid sensor (mTOR) of the alpha cell.</div></details>
+<h3>Links between elements</h3>
+<details class="t1d-card"><summary>PARACRINE BRAKE IN THE CORE</summary><div class="t1d-note">From: Beta cell ──► To: Alpha cell
+Mechanism: A high local concentration of insulin, zinc ions (Zn²⁺) and GABA from the secretory granules of beta cells closes the potassium channels of alpha cells and stops glucagon release.</div></details>
+<details class="t1d-card"><summary>SOMATOSTATIN BRAKE IN THE CORE</summary><div class="t1d-note">From: Delta cell ──► To: Alpha cell
+Mechanism: Somatostatin released by the delta cell binds SSTR2 receptors of the alpha cell and suppresses excess glucagon secretion.</div></details>
+<details class="t1d-card"><summary>BETA-CELL REDIFFERENTIATION</summary><div class="t1d-note">From: “Dormant” beta cells ──► To: Beta cell
+Mechanism: When sugar stabilizes (TIR &gt; 70–80%) and ER stress is relieved, dormant cells switch the PDX1 and MAFA genes back on and return to insulin synthesis.</div></details>
+<details class="t1d-card"><summary>FUNCTIONAL POOL MARKER</summary><div class="t1d-note">From: Beta cell ──► To: C-peptide
+Mechanism: For every molecule of its own insulin, the beta cell releases 1 molecule of C-peptide into the blood.</div></details>
+<details class="t1d-card"><summary>INCRETIN STIMULATION OF THE DELTA CELL</summary><div class="t1d-note">From: GLP-1 and GIP receptors ──► To: Delta cell
+Mechanism: Activation of the cAMP/PKA pathway stimulates somatostatin secretion, which then brakes the alpha cell.</div></details>
+<details class="t1d-card"><summary>GLUCAGON&#x27;S CROSS-LOBE HIT ON THE BETA CELL</summary><div class="t1d-note">From: Glucagon ──► Liver (GCGR) ──► To: TXNIP sensor (Beta cell)
+Mechanism: An inappropriate glucagon surge after a meal makes the liver release extra glucose, which raises blood sugar and switches on the apoptosis gene TXNIP in beta cells.</div></details>
+<details class="t1d-card"><summary>MITOTIC DIVISION OF THE BETA CELL</summary><div class="t1d-note">From: Cell cycle (DYRK1A ⊣ NFAT / Cyclin D2) ──► To: Beta cell
+Mechanism: When the DYRK1A brake is released and growth factors (IGF-1, GLP-1, insulin) are present against a background of high TIR, direct division (replication) of the body&#x27;s own beta cells is triggered.</div></details>
+<details class="t1d-card"><summary>THYMUSAMIN RISK VECTOR</summary><div class="t1d-note">From: Thymusamin ──► To: CD8+ killer T cells
+Mechanism: Non-specific peptide stimulation of the thymus can activate both protective Treg cells and autoreactive CD8+ killer T cells at the same time, intensifying insulitis.</div></details>
+<details class="t1d-card"><summary>PANCRAMIN RISK VECTOR</summary><div class="t1d-note">From: Pancramin ──► To: ER stress and HIPs
+Mechanism: Forced peptide stimulation of pancreatic tissue during active autoimmune inflammation can increase the metabolic overload (ER stress) and create cross-antigenic noise.</div></details>
+<details class="t1d-card"><summary>START OF BETA-CELL DIVISION</summary><div class="t1d-note">From: DYRK1A inhibitors (Harmine) + GLP-1 ──► To: Cell cycle (NFAT / Cyclin D2)
+Mechanism: Releasing the intranuclear DYRK1A brake, in synergy with activation of the cAMP/PKA pathway, speeds up the division of human beta cells 5–7 times.</div></details>
+</article>
+
+<footer class="site"><div class="container foot-grid">
+  <div>© 2026 InsulinCalc</div>
+  <div class="foot-links"><a href="/en/insulin-dose-guide/">Insulin dose guide</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/o-sd1/" hreflang="ru">Русский</a></div>
+</div></footer>
+<script src="/assets/js/t1d-map.js?v=20261124a" defer></script>
+</body>
+</html>
