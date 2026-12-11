@@ -18,9 +18,7 @@
 .t1d-card summary{cursor:pointer;padding:10px 14px;font-weight:600;list-style-position:inside}
 .t1d-card .t1d-note{padding:0 14px 14px;white-space:pre-wrap;line-height:1.5;font-size:14px;color:#3c4043;overflow-wrap:anywhere}
 
-/* Полноэкранный режим: только карта */
-body.t1d-full{margin:0;background:#081220;overflow:hidden}
-body.t1d-full .t1d-scroll{position:fixed;inset:0;height:auto;min-height:0;border:0;border-radius:0}
-.t1d-tools{position:fixed;top:10px;right:10px;z-index:55;display:flex;gap:6px}
-.t1d-btn{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:36px;padding:0 10px;background:#14243cdd;border:1px solid #6584ab;color:#fff;border-radius:8px;font:600 15px Arial,sans-serif;text-decoration:none;cursor:pointer;backdrop-filter:blur(4px)}
-.t1d-btn:hover{background:#203a59}
+/* Страница-карта: шапка сайта + диаграмма на всю ширину, прокрутка страницы */
+body.t1d-page{background:#081220}
+body.t1d-page .t1d-scroll{display:block;height:auto;min-height:0;border:0;border-radius:0;overflow-x:auto;overflow-y:visible}
+.t1d-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

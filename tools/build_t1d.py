@@ -2,7 +2,7 @@
 """Генерирует страницы «Об СД1» (RU) и «About T1D» (EN) из assets/data/t1d-*.json.
 Запуск из корня репозитория:  python3 -I tools/build_t1d.py"""
 import json, re, html, os
-V = '20261124a'
+V = '20261211a'
 def load(p): return json.load(open(p, encoding='utf-8'))
 RU, EN = load('assets/data/t1d-ru.json'), load('assets/data/t1d-en.json')
 def esc(s): return html.escape(s, quote=True)
@@ -102,19 +102,19 @@ def render(key):
 <script type="application/ld+json">{ld}</script>
 <script src="/assets/js/analytics.js?v={V}" defer></script>
 </head>
-<body class="t1d-full">
-<div id="t1d-scroll" class="t1d-scroll">
+<body class="t1d-page">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="{c['home']}"><img src="/assets/img/favicon.svg" alt="InsulinCalc" width="28" height="28"><span>InsulinCalc</span></a>
+  {nav}
+  <div class="right"><a class="lang-btn" href="{c['alt']}" hreflang="{c['altlang']}" style="text-decoration:none">{c['altlang'].upper()}</a></div>
+</div></header>
+<main id="t1d-scroll" class="t1d-scroll">
+  <h1 class="t1d-sr">{esc(c['h1'])}</h1>
   <div id="t1d-map" data-geo="/assets/data/t1d-map.json?v={V}" data-text="{c['txt']}?v={V}" data-aria="{esc(c['aria'])}" data-error="{esc(c['err'])}">
     <p id="t1d-loading" class="t1d-loading">{esc(c['loading'])}</p>
   </div>
-</div>
+</main>
 <noscript><p class="t1d-loading">{esc(c['noscript'])}</p></noscript>
-<div class="t1d-tools">
-  <a href="{c['home']}" class="t1d-btn" aria-label="InsulinCalc" title="InsulinCalc">⌂</a>
-  <a href="{c['alt']}" hreflang="{c['altlang']}" class="t1d-btn" title="{c['altlang'].upper()}">{c['altlang'].upper()}</a>
-  <button type="button" class="t1d-btn" id="t1d-minus" aria-label="{esc(c['minus'])}">−</button>
-  <button type="button" class="t1d-btn" id="t1d-plus" aria-label="{esc(c['plus'])}">+</button>
-</div>
 <aside id="t1d-popup" hidden role="dialog"><button type="button" id="t1d-close" aria-label="{esc(c['close'])}">×</button><div id="t1d-note"></div></aside>
 <script src="/assets/js/t1d-map.js?v={V}" defer></script>
 </body>

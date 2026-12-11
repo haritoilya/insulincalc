@@ -122,7 +122,7 @@
   }
   function setWidth() {
     var avail = wrap.clientWidth;
-    baseW = avail < 700 ? Math.max(avail * 2.6, 900) : Math.min(avail, 1600);
+    baseW = avail < 700 ? 900 : avail;
     map.style.width = Math.round(baseW * zoom) + 'px';
   }
   function build(geo, txt) {
@@ -153,8 +153,6 @@
   ]).then(function (a) { build(a[0], a[1]); }).catch(function () {
     var ld = document.getElementById('t1d-loading'); if (ld) ld.textContent = host.getAttribute('data-error') || 'Error';
   });
-  document.getElementById('t1d-plus').onclick = function () { changeZoom(1.25); };
-  document.getElementById('t1d-minus').onclick = function () { changeZoom(0.8); };
   document.getElementById('t1d-close').onclick = closeNote;
   panel.addEventListener('pointerenter', function () { clearTimeout(hideTimer); });
   panel.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !pinned) closeNote(); });
@@ -162,4 +160,5 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeNote(); });
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { closeNote(); if (map) setWidth(); }, 120); });
   wrap.addEventListener('scroll', function () { if (active && !pinned) closeNote(); else place(); }, { passive: true });
+  window.addEventListener('scroll', function () { if (active && !pinned) closeNote(); }, { passive: true });
 })();
