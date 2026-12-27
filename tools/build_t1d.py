@@ -2,7 +2,7 @@
 """Генерирует страницы «Об СД1» (RU) и «About T1D» (EN) из assets/data/t1d-*.json.
 Запуск из корня репозитория:  python3 -I tools/build_t1d.py"""
 import json, re, html, os
-V = '20261227a'
+V = '20261227b'
 def load(p): return json.load(open(p, encoding='utf-8'))
 RU, EN = load('assets/data/t1d-ru.json'), load('assets/data/t1d-en.json')
 def esc(s): return html.escape(s, quote=True)
