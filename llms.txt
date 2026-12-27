@@ -6,5 +6,7 @@
 - [Insulin dose calculator (EN)](https://insulincalc.online/en/): overview, FAQ
 - [How to calculate an insulin dose (EN)](https://insulincalc.online/en/insulin-dose-guide/): formulas, worked examples
 - [Как рассчитать дозу инсулина (RU)](https://insulincalc.online/kak-rasschitat-dozu-insulina/): формулы, примеры
+- [About T1D — interactive map (EN)](https://insulincalc.online/en/about-t1d/): hypotheses about type 1 diabetes, unverified, not medical advice
+- [Об СД1 — интерактивная карта (RU)](https://insulincalc.online/o-sd1/): гипотезы о диабете 1 типа, не проверены, не медицинская рекомендация
 - [Privacy](https://insulincalc.online/privacy/)
 - [Terms](https://insulincalc.online/terms/)

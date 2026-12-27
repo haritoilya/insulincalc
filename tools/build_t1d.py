@@ -49,7 +49,7 @@ def render(key):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "InsulinCalc", "item": "https://insulincalc.online" + c['home']},
             {"@type": "ListItem", "position": 2, "name": c['crumb'], "item": "https://insulincalc.online" + c['url']}]},
-        {"@type": "WebPage", "name": c['h1'], "inLanguage": c['lang'], "url": "https://insulincalc.online" + c['url'], "dateModified": "2026-11-24"}]}, ensure_ascii=False)
+        {"@type": "WebPage", "name": c['h1'], "inLanguage": c['lang'], "url": "https://insulincalc.online" + c['url'], "dateModified": "2026-12-27"}]}, ensure_ascii=False)
     nav = ('<nav class="nav"><a href="/app/">Калькулятор</a><a href="/report/">Отчёты</a></nav>' if key == 'ru' else
            '<nav class="nav"><a href="/app/" onclick="try{localStorage.setItem(\'ic_lang\',\'en\')}catch(e){}">Calculator</a><a href="/report/" onclick="try{localStorage.setItem(\'ic_lang\',\'en\')}catch(e){}">Reports</a></nav>')
     fl = ''.join('<a href="%s"%s>%s</a>' % (u, ' hreflang="%s"' % ('en' if u.startswith('/en/') or u == '/o-sd1/' and False else 'ru') if i == len(c['fl']) - 1 else '', n) for i, (u, n) in enumerate(c['fl']))
@@ -60,7 +60,7 @@ def render(key):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(c['title'])}</title>
 <meta name="description" content="{esc(c['desc'])}">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="https://insulincalc.online{c['url']}">
 <link rel="alternate" hreflang="{c['lang']}" href="https://insulincalc.online{c['url']}">
 <link rel="alternate" hreflang="{c['altlang']}" href="https://insulincalc.online{c['alt']}">
@@ -84,7 +84,7 @@ def render(key):
   <div class="right"><a class="lang-btn" href="{c['alt']}" hreflang="{c['altlang']}" style="text-decoration:none">{c['altlang'].upper()}</a></div>
 </div></header>
 <main id="t1d-scroll" class="t1d-scroll">
-  <h1 class="t1d-sr">{esc(c['h1'])}</h1>
+  <div class="t1d-sr"><h1>{esc(c['h1'])}</h1><p>{esc(c['intro'])}</p><p>{esc(plain(c['warn']))}</p></div>
   <div id="t1d-map" data-geo="/assets/data/t1d-map.json?v={V}" data-text="{c['txt']}?v={V}" data-aria="{esc(c['aria'])}" data-error="{esc(c['err'])}">
     <p id="t1d-loading" class="t1d-loading">{esc(c['loading'])}</p>
   </div>
