@@ -2,7 +2,7 @@
 """Генерирует страницы «Об СД1» (RU) и «About T1D» (EN) из assets/data/t1d-*.json.
 Запуск из корня репозитория:  python3 -I tools/build_t1d.py"""
 import json, re, html, os
-V = '20261211a'
+V = '20261227a'
 def load(p): return json.load(open(p, encoding='utf-8'))
 RU, EN = load('assets/data/t1d-ru.json'), load('assets/data/t1d-en.json')
 def esc(s): return html.escape(s, quote=True)
@@ -12,7 +12,7 @@ L = {
  'ru': dict(
   lang='ru', url='/o-sd1/', alt='/en/about-t1d/', altlang='en', txt='/assets/data/t1d-ru.json', data=RU,
   title='Об СД1 — интерактивная карта гипотез о диабете 1 типа — InsulinCalc',
-  desc='Интерактивная карта «Вселенная СД1»: бета-, альфа- и дельта-клетки, иммунитет, ER-стресс, TXNIP, регенерация. Исходные гипотезы, не медицинская рекомендация.',
+  desc='Интерактивная карта «Вселенная СД1»: бета-, альфа- и дельта-клетки, иммунитет, цикл Кребса, ER-стресс, TXNIP. Исходные гипотезы, не медицинская рекомендация.',
   h1='Об СД1: интерактивная карта «Вселенная СД1»', crumb='Об СД1', home='/',
   intro='Это справочная карта о том, как устроены островки Лангерганса при диабете 1 типа и какие вмешательства обсуждаются в научной литературе: иммунитет, стресс эндоплазматической сети, сенсор глюкозы TXNIP, деление и регенерация бета-клеток, ось «кишечник — поджелудочная». Наведите курсор или нажмите на карточку или стрелку, чтобы увидеть описание, входящие и исходящие связи.',
   warn='⚠️ <b>Медицинские утверждения на карте не проверены.</b> Карта содержит исходные гипотезы и утверждения о лечении (в том числе о препаратах и добавках, у части которых нет доказательной базы). Не используйте её для принятия медицинских решений и не меняйте терапию самостоятельно — это решает ваш лечащий эндокринолог. Для расчёта дозы инсулина используйте <a href="/app/">калькулятор</a>.',
@@ -28,7 +28,7 @@ L = {
  'en': dict(
   lang='en', url='/en/about-t1d/', alt='/o-sd1/', altlang='ru', txt='/assets/data/t1d-en.json', data=EN,
   title='About T1D — Interactive Map of Type 1 Diabetes Hypotheses — InsulinCalc',
-  desc='Interactive “T1D Universe” map: beta, alpha and delta cells, immunity, ER stress, TXNIP, regeneration. Original hypotheses, not medical advice.',
+  desc='Interactive “T1D Universe” map: beta, alpha and delta cells, immunity, the Krebs cycle, ER stress, TXNIP. Original hypotheses, not medical advice.',
   h1='About T1D: the interactive “T1D Universe” map', crumb='About T1D', home='/en/',
   intro='This is a reference map of how the islets of Langerhans work in type 1 diabetes and which interventions are discussed in the scientific literature: immunity, endoplasmic reticulum stress, the glucose sensor TXNIP, beta-cell division and regeneration, and the gut–pancreas axis. Hover over or tap any card or arrow to see its description and its incoming and outgoing links.',
   warn='⚠️ <b>The medical statements on this map are unverified.</b> The map contains original hypotheses and claims about treatment (including drugs and supplements, some of which have no evidence base). Do not use it to make medical decisions and do not change your treatment on your own — that is for your diabetes care team. To calculate an insulin dose, use the <a href="/app/" onclick="try{localStorage.setItem(\'ic_lang\',\'en\')}catch(e){}">calculator</a>.',
@@ -43,33 +43,8 @@ L = {
   upd='Updated: 24 Nov 2026'),
 }
 
-def terms(c):
-    d = c['data']; items = {k: v for k, v in d.items() if v.get('n') and not k.startswith('e_')}
-    out = {}
-    for k, v in items.items():
-        m = re.match(r'([a-z])_(?:o(\d)_)?', k)
-        g, o = m.group(1), (m.group(2) or '')
-        out.setdefault(g, {}).setdefault(o, []).append(k)
-    return out
-def edges(c):
-    d = c['data']; return [(k, v) for k, v in d.items() if k.startswith('e_') and v.get('n')]
-
 def render(key):
-    c = L[key]; d = c['data']; t = terms(c)
-    ref = []
-    for g, gname in c['groups']:
-        if g not in t: continue
-        ref.append('<h3>%s</h3>' % esc(gname))
-        for o in sorted(t[g]):
-            if c['orb'].get(o): ref.append('<h4>%s</h4>' % esc(c['orb'][o]))
-            for k in t[g][o]:
-                title = plain(d[k].get('l') or k)
-                ref.append('<details class="t1d-card"><summary>%s</summary><div class="t1d-note">%s</div></details>' % (esc(title), esc(d[k]['n'])))
-    ref.append('<h3>%s</h3>' % esc(c['links']))
-    for k, v in edges(c):
-        n = v['n'].split('\n', 1)
-        ref.append('<details class="t1d-card"><summary>%s</summary><div class="t1d-note">%s</div></details>' % (esc(n[0].strip('【】')), esc(n[1] if len(n) > 1 else '')))
-    notice = plain(d['v1_medical_notice']['l'])
+    c = L[key]; d = c['data']
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "InsulinCalc", "item": "https://insulincalc.online" + c['home']},

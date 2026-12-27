@@ -125,6 +125,7 @@
     baseW = avail < 700 ? 900 : avail;
     map.style.width = Math.round(baseW * zoom) + 'px';
   }
+  function isBack(c) { return /^orbit_/.test(c.id) || c.id === 'ring_krebs'; }
   function build(geo, txt) {
     cells = geo.map(function (c) {
       var t = txt[c.id] || {};
@@ -134,9 +135,9 @@
     map = svg('svg', { id: 't1d-svg', viewBox: '0 0 3600 4100', role: 'group', 'aria-label': host.getAttribute('data-aria') || '' }, host);
     map.style.display = 'block'; map.style.height = 'auto';
     defs = svg('defs', {});
-    cells.filter(function (c) { return /^orbit_/.test(c.id); }).forEach(vertex);
+    cells.filter(isBack).forEach(vertex);
     cells.filter(function (c) { return c.edge === '1'; }).forEach(edge);
-    cells.filter(function (c) { return c.edge !== '1' && !/^orbit_/.test(c.id); }).forEach(vertex);
+    cells.filter(function (c) { return c.edge !== '1' && !isBack(c); }).forEach(vertex);
     setWidth();
     var ld = document.getElementById('t1d-loading'); if (ld) ld.remove();
   }
